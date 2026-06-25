@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.header .logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #2a2a72;
+    text-decoration: none;
+}
+
+.header nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: 500;
+    color: #444;
+}
+
+.btn {
+    padding: 12px 24px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background: #2a2a72;
+    color: #fff;
+}
+
+.btn-secondary {
+    background: #fff;
+    color: #2a2a72;
+    border: 2px solid #2a2a72;
+}
+
+/* Hero */
+.hero {
+    background: #f4f4f9;
+    padding: 80px 0;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    color: #2a2a72;
+}
+
+.hero-text p {
+    margin: 16px 0;
+    font-size: 18px;
+    max-width: 500px;
+}
+
+.hero-buttons .btn {
+    margin-right: 10px;
+}
+
+/* Features */
+.features {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.feature-cards {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    width: 30%;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Donate */
+.donation-section {
+    background: #2a2a72;
+    color: #fff;
+    text-align: center;
+    padding: 60px 0;
+}
+
+.donation-section .btn {
+    margin-top: 16px;
+}
+
+/* Testimonials */
+.testimonials {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.testimonials-grid {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.testimonial-card {
+    width: 45%;
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+/* Footer */
+.footer {
+    background: #222;
+    color: #ccc;
+    text-align: center;
+    padding: 20px 0;
+}

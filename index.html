@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banking Dashboard</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+        
+        .container {
+            display: flex;
+            min-height: 100vh;
+        }
+        
+        /* Sidebar Styles */
+        .sidebar {
+            width: 250px;
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #34495e;
+            text-align: center;
+        }
+        
+        .menu {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        
+        .menu-btn {
+            padding: 12px 15px;
+            background-color: #34495e;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        
+        .menu-btn:hover {
+            background-color: #3498db;
+        }
+        
+        /* Main Content Styles */
+        .main-content {
+            flex: 1;
+            padding: 30px;
+        }
+        
+        .header {
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+        
+        /* Features Grid */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .feature-card {
+            background-color: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            text-align: center;
+            text-decoration: none;
+            color: #333;
+            transition: transform 0.3s;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .feature-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+        
+        .feature-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        
+        .feature-desc {
+            color: #7f8c8d;
+            margin-top: 10px;
+            font-size: 14px;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+            
+            .sidebar {
+                width: 100%;
+                padding: 15px;
+            }
+            
+            .menu {
+                flex-direction: row;
+                flex-wrap: wrap;
+            }
+            
+            .menu-btn {
+                flex: 1;
+                min-width: 120px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="logo">BANK</div>
+            <div class="menu">
+                <a href="dashboard.html" class="menu-btn">Dashboard</a>
+                <a href="accounts.html" class="menu-btn">Accounts</a>
+                <a href="transactions.html" class="menu-btn">Transactions</a>
+                <a href="cards.html" class="menu-btn">Cards</a>
+                <a href="settings.html" class="menu-btn">Settings</a>
+                <a href="logout.html" class="menu-btn">Logout</a>
+            </div>
+        </div>
+        
+        <!-- Main Content -->
+        <div class="main-content">
+            <div class="header">
+                <h1>Banking Features</h1>
+                <p>Select a feature to proceed</p>
+            </div>
+            
+            <div class="features-grid">
+                <a href="withdraw.html" class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <div class="feature-title">Withdraw Money</div>
+                    <div class="feature-desc">Take money out from your account</div>
+                </a>
+                
+                <a href="deposit.html" class="feature-card">
+                    <div class="feature-icon">💳</div>
+                    <div class="feature-title">Deposit Money</div>
+                    <div class="feature-desc">Add money to your account</div>
+                </a>
+                
+                <a href="transfer.html" class="feature-card">
+                    <div class="feature-icon">↔️</div>
+                    <div class="feature-title">Transfer Money</div>
+                    <div class="feature-desc">Send money to other accounts</div>
+                </a>
+                
+                <a href="balance.html" class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <div class="feature-title">Check Balance</div>
+                    <div class="feature-desc">View your current balance</div>
+                </a>
+                
+                <a href="statement.html" class="feature-card">
+                    <div class="feature-icon">📄</div>
+                    <div class="feature-title">Bank Statement</div>
+                    <div class="feature-desc">View your transaction history</div>
+                </a>
+                
+                <a href="loan.html" class="feature-card">
+                    <div class="feature-icon">🏦</div>
+                    <div class="feature-title">Apply for Loan</div>
+                    <div class="feature-desc">Request for a new loan</div>
+                </a>
+                
+                <a href="billpay.html" class="feature-card">
+                    <div class="feature-icon">🧾</div>
+                    <div class="feature-title">Pay Bills</div>
+                    <div class="feature-desc">Pay your utility bills</div>
+                </a>
+                
+                <a href="support.html" class="feature-card">
+                    <div class="feature-icon">📞</div>
+                    <div class="feature-title">Customer Support</div>
+                    <div class="feature-desc">Get help and support</div>
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
